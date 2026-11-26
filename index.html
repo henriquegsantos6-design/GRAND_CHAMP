@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Messenger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="login-box">
+            <h1>facebook</h1>
+            <h2>Messenger</h2>
+            <p>Entre para começar a conversar.</p>
+
+            <form id="login-form">
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="chat-screen" style="display: none;">
+
+        <header class="topo">
+            <h1>facebook</h1>
+            <span>Messenger</span>
+        </header>
+
+        <main class="container">
+
+            <aside class="sidebar">
+                <h2>Conversas</h2>
+
+                <input type="text" placeholder="Pesquisar no Messenger">
+
+                <div class="contato ativo">
+                    <div class="avatar">💬</div>
+
+                    <div>
+                        <h3>Bate-papo</h3>
+                        <p>Conversa em tempo real</p>
+                    </div>
+                </div>
+
+                <div class="usuario-logado">
+                    Conectado como:
+                    <strong id="usuario-atual"></strong>
+                </div>
+            </aside>
+
+            <section class="chat">
+
+                <div class="chat-header">
+                    <div class="avatar">💬</div>
+
+                    <div>
+                        <h3>Bate-papo</h3>
+                        <p>Ativo agora</p>
+                    </div>
+                </div>
+
+                <div id="mensagens" class="mensagens">
+                    <div class="boas-vindas">
+                        <h3>Bem-vindo ao Messenger!</h3>
+                        <p>Envie uma mensagem para começar.</p>
+                    </div>
+                </div>
+
+                <form id="message-form" class="campo-mensagem">
+                    <input
+                        type="text"
+                        id="mensagem"
+                        placeholder="Digite uma mensagem..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit">Enviar</button>
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+
+</body>
+</html>

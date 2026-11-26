@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+}
+
+/* LOGIN */
+
+#login-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 12px #ccc;
+}
+
+.login-box h1 {
+    color: #0866ff;
+    font-size: 38px;
+}
+
+.login-box h2 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.login-box p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #0866ff;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CABEÇALHO */
+
+#chat-screen {
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.topo {
+    height: 65px;
+    background: white;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.topo h1 {
+    color: #0866ff;
+    font-size: 27px;
+}
+
+.topo span {
+    color: #555;
+}
+
+/* CONVERSAS */
+
+.container {
+    display: flex;
+    height: calc(100vh - 65px);
+    background: white;
+}
+
+.sidebar {
+    width: 320px;
+    border-right: 1px solid #ddd;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar input {
+    width: 100%;
+    padding: 12px;
+    background: #f0f2f5;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.contato {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.contato.ativo {
+    background: #e7f3ff;
+}
+
+.contato h3 {
+    font-size: 15px;
+}
+
+.contato p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.avatar {
+    background: #0866ff;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.usuario-logado {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666;
+}
+
+/* CHAT */
+
+.chat {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    height: 75px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 12px;
+}
+
+.chat-header p {
+    color: #31a24c;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.mensagens {
+    flex: 1;
+    min-height: 0;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.boas-vindas {
+    text-align: center;
+    color: #777;
+    margin-top: 30px;
+}
+
+.boas-vindas p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+/* BALÕES DE MENSAGEM */
+
+.mensagem {
+    max-width: 65%;
+    padding: 11px 15px;
+    border-radius: 18px;
+    background: #e4e6eb;
+    align-self: flex-start;
+    overflow-wrap: anywhere;
+    color: #222;
+}
+
+.mensagem.minha {
+    background: #0866ff;
+    color: white;
+    align-self: flex-end;
+}
+
+.mensagem strong {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.horario {
+    display: block;
+    font-size: 10px;
+    margin-top: 6px;
+    opacity: 0.7;
+}
+
+/* CAMPO DE MENSAGEM */
+
+.campo-mensagem {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.campo-mensagem input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    background: #f0f2f5;
+    border-radius: 25px;
+    outline: none;
+}
+
+.campo-mensagem button {
+    background: #0866ff;
+    color: white;
+    border: none;
+    padding: 0 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 110px;
+        padding: 10px;
+    }
+
+    .sidebar h2 {
+        font-size: 17px;
+    }
+
+    .contato {
+        padding: 5px;
+    }
+
+    .contato p,
+    .usuario-logado {
+        display: none;
+    }
+
+    .mensagem {
+        max-width: 85%;
+    }
+}
